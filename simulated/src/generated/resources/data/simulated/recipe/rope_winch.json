@@ -1,0 +1,18 @@
+{
+  "category": "misc",
+  "key": {
+    "H": "create:shaft",
+    "I": "#c:plates/iron",
+    "S": "create:industrial_iron_block"
+  },
+  "pattern": [
+    "I",
+    "H",
+    "S"
+  ],
+  "result": {
+    "count": 1,
+    "id": "simulated:rope_winch"
+  },
+  "type": "minecraft:crafting_shaped"
+}

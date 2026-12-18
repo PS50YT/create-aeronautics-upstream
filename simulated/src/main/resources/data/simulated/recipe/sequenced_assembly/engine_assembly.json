@@ -1,0 +1,50 @@
+{
+  "ingredient": "#c:plates/iron",
+  "junks": [
+    {
+      "chance": 16,
+      "id": "create:iron_sheet"
+    },
+    {
+      "chance": 15,
+      "id": "minecraft:iron_nugget"
+    },
+    {
+      "chance": 10,
+      "id": "create:industrial_iron_block"
+    },
+    {
+      "chance": 8,
+      "id": "minecraft:iron_bars"
+    },
+    {
+      "id": "minecraft:iron_helmet"
+    }
+  ],
+  "loops": 8,
+  "result": {
+    "chance": 0.5,
+    "id": "simulated:engine_assembly"
+  },
+  "sequence": [
+    {
+      "ingredient": "$ingredient",
+      "processing_time": 50,
+      "results": [
+        "$result"
+      ],
+      "type": "create:cutting"
+    },
+    {
+      "ingredient": "$ingredient",
+      "results": [
+        "$result"
+      ],
+      "type": "create:pressing"
+    }
+  ],
+  "transitional_item": {
+    "id": "simulated:incomplete_engine_assembly"
+  },
+  "type": "create:sequenced_assembly"
+}

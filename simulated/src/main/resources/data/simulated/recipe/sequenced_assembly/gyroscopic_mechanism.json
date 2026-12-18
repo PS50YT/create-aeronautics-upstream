@@ -1,0 +1,59 @@
+{
+  "ingredient": "#c:plates/iron",
+  "junks": [
+    {
+      "chance": 8,
+      "id": "create:iron_sheet"
+    },
+    {
+      "chance": 8,
+      "id": "create:andesite_alloy"
+    },
+    {
+      "chance": 3,
+      "id": "create:brass_nugget"
+    },
+    {
+      "chance": 2,
+      "id": "create:crushed_raw_iron"
+    },
+    {
+      "id": "minecraft:compass"
+    }
+  ],
+  "loops": 5,
+  "result": {
+    "chance": 0.9009009,
+    "id": "simulated:gyroscopic_mechanism"
+  },
+  "sequence": [
+    {
+      "ingredient": "create:cogwheel",
+      "results": [
+        "$result"
+      ],
+      "target": "$ingredient",
+      "type": "create:deploying"
+    },
+    {
+      "ingredient": "create:shaft",
+      "results": [
+        "$result"
+      ],
+      "target": "$ingredient",
+      "type": "create:deploying"
+    },
+    {
+      "ingredient": "#c:nuggets/brass",
+      "results": [
+        "$result"
+      ],
+      "target": "$ingredient",
+      "type": "create:deploying"
+    }
+  ],
+  "transitional_item": {
+    "id": "simulated:incomplete_gyroscopic_mechanism"
+  },
+  "type": "create:sequenced_assembly"
+}

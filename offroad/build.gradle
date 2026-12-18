@@ -1,0 +1,11 @@
+plugins {
+    id 'java-library'
+    id 'net.fabricmc.fabric-loom'
+}
+
+apply from: rootProject.file('gradle/fabric-module.gradle')
+
+dependencies {
+    implementation project(':sable')
+    implementation project(':simulated')
+}

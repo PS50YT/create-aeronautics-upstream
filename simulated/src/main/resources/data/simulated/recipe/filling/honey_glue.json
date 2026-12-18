@@ -1,0 +1,12 @@
+{
+  "fluid_ingredient": {
+    "amount": 40500,
+    "fluid_tag": "#c:honey",
+    "type": "fluid_tag"
+  },
+  "ingredient": "#c:plates/iron",
+  "result": {
+    "id": "simulated:honey_glue"
+  },
+  "type": "create:filling"
+}

@@ -1,0 +1,18 @@
+{
+  "category": "misc",
+  "key": {
+    "C": "create:crushing_wheel",
+    "G": "create:industrial_iron_block",
+    "S": "#c:plates/iron"
+  },
+  "pattern": [
+    "C",
+    "G",
+    "S"
+  ],
+  "result": {
+    "count": 1,
+    "id": "offroad:rockcutting_wheel"
+  },
+  "type": "minecraft:crafting_shaped"
+}

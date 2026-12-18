@@ -113,4 +113,3 @@ To run one generated case, pass its complete GameTest id:
 
 Maintainers can capture current placed structures with `-PupdatePonderFixtures`, then use
 `mergePonderNbtRuntime` and `generatePonderRuntimeOverrides` to create reviewable migration output
-under `aeronautics/build/ponder-migration/`. These tasks do not replace the source fixtures.

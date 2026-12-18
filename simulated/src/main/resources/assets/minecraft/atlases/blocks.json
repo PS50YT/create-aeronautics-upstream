@@ -1,0 +1,24 @@
+{
+  "sources": [
+    {
+      "type": "single",
+      "resource": "simulated:item/plungerlauncher"
+    },
+    {
+      "type": "single",
+      "resource": "simulated:item/zapper_staff"
+    },
+    {
+      "type": "single",
+      "resource": "simulated:entity/diagram_large"
+    },
+    {
+      "type": "single",
+      "resource": "simulated:entity/diagram_medium"
+    },
+    {
+      "type": "single",
+      "resource": "simulated:entity/diagram_small"
+    }
+  ]
+}
